@@ -20,7 +20,7 @@
         "lodash": "^4.18.1",
         "lodash-es": "^4.18.1",
         "microsoft-cognitiveservices-speech-sdk": "^1.49.0",
-        "postcss": "^8.5.10",
+        "postcss": "^8.5.16",
 
         "react": "^19.2.5",
         "react-dom": "^19.2.5",
